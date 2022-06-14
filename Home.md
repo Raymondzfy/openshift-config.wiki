@@ -1,11 +1,11 @@
 Welcome to the openshift-config wiki!
 
 # Openshift User Authentication
-`here are several OpenShift resources related to authentication and authorization. The following is a list of the primary resource types and their definitions:`
+    here are several OpenShift resources related to authentication and authorization. The following is a list of the primary resource types and their definitions:
 
 **User**
 
-    `In the OpenShift Container Platform architecture, users are entities that interact with the API server. The user resource represents an actor within the system. Assign permissions by adding roles to the user directly or to the groups of which the user is a member.`
+    In the OpenShift Container Platform architecture, users are entities that interact with the API server. The user resource represents an actor within the system. Assign permissions by adding roles to the user directly or to the groups of which the user is a member.
 
 **Identity**
 
