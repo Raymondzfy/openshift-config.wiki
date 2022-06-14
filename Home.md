@@ -1,7 +1,7 @@
 Welcome to the openshift-config wiki!
 
 # Openshift User Authentication
-    here are several OpenShift resources related to authentication and authorization. The following is a list of the primary resource types and their definitions:
+    <pre>here are several OpenShift resources related to authentication and authorization. The following is a list of the primary resource types and their definitions:</pre>
 
 **User**
 
